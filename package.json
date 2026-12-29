@@ -1,0 +1,17 @@
+{
+  "name": "assignment2-nurislam",
+  "version": "1.0.0",
+  "description": "Movies API with Express 5 in an MVC structure",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
